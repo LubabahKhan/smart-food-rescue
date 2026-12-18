@@ -4,8 +4,8 @@ Date,Product,Prepared,Sold,Unsold,Waste Percentage,Unsold Production Cost
 15-12-2026,Chocolate Muffin,35,28,7,20,210
 15-12-2026,Chicken Roll,30,24,6,20,240
 15-12-2026,Veg Puff,50,38,12,24,180
-16-12-2026,Veg Sandwich,36,32
-16-12-2026,Samosa,50,45
-16-12-2026,Chocolate Muffin,32,28
-16-12-2026,Chicken Roll,27,24
-16-12-2026,Veg Puff,43,38
+16-12-2026,Veg Sandwich,36,32,4,11.11,100
+16-12-2026,Samosa,50,45,5,10,60
+16-12-2026,Chocolate Muffin,32,28,4,12.5,120
+16-12-2026,Chicken Roll,27,24,3,11.11,120
+16-12-2026,Veg Puff,43,38,5,11.63,75
